@@ -16,8 +16,8 @@ tasks:
     cmds:
       - uv run python3 src/main.py --day=1
   
-  test:day-one:
+  run:day-two:
     preconditions:
       - uv sync
     cmds:
-      - uv run python3 src/test_main.py
+      - uv run python3 src/main.py --day=2

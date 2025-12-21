@@ -1,9 +1,11 @@
 import argparse
 
 from day_one import main as day_one
+from day_two import main as day_two
 
 days = {
-    1: day_one
+    1: day_one,
+    2: day_two
 }
 
 def main():
