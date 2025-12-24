@@ -21,3 +21,15 @@ tasks:
       - uv sync
     cmds:
       - uv run python3 src/main.py --day=2
+    
+  run:day-three:
+    preconditions:
+      - uv sync
+    cmds:
+      - uv run python3 src/main.py --day=3
+
+  run:day-four:
+    preconditions:
+      - uv sync
+    cmds:
+      - uv run python3 src/main.py --day=4
