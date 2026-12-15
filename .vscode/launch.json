@@ -8,9 +8,10 @@
             "name": "Python Debugger: main.py with Arguments",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/2025/src/main.py",
+            "program": "${workspaceFolder}/2026/src/main.py",
             "console": "integratedTerminal",
-            "args": "${command:pickArgs}"
+            "args": "--day=3"
+            //"args": "${command:pickArgs}"
         }
     ]
 }
