@@ -10,7 +10,7 @@
             "request": "launch",
             "program": "${workspaceFolder}/2026/src/main.py",
             "console": "integratedTerminal",
-            "args": "--day=4"
+            "args": "--day=5"
             //"args": "${command:pickArgs}"
         }
     ]

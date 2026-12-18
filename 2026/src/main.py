@@ -4,8 +4,9 @@ from day_one import main as day_one
 from day_two import main as day_two
 from day_three import main as day_three
 from day_four import main as day_four
+from day_five import main as day_five
 
-days = {1: day_one, 2: day_two, 3: day_three, 4: day_four}
+days = {1: day_one, 2: day_two, 3: day_three, 4: day_four, 5: day_five}
 
 
 def main():
